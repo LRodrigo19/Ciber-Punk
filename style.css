@@ -1,0 +1,96 @@
+body {
+    background-color: beige;
+    text-align: center;
+}
+p {
+    font-size: 25px;
+}
+
+body {
+    background-color: beige;
+    text-align: center;
+    /* Se cambia la letra */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333; 
+    line-height: 1.6; /* Deja mas espacio entre lineas*/
+}
+
+body {
+    padding: 50px; /* Esto separa los bordes del navegador */
+}
+
+h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+    letter-spacing: 2px; /* Separa letras del título */
+}
+
+img {
+    border-radius: 15px; /* Bordes suaves */
+    box-shadow: 0px 10px 30px rgba(0,0,0,0.1); /* Una sombra sutil para que parezca que flota */
+    margin: 30px 0; /* Separa la imagen del texto de arriba y abajo */
+}
+
+p {
+    max-width: 800px; /* Evita que las líneas sean demasiado largas y difíciles de leer */
+    margin-left: auto;
+    margin-right: auto;
+}
+
+ul {
+    display: inline-block; /* Hace que el cuadro de la lista no ocupe todo el ancho */
+    text-align: left;      /* Alinea los puntos y el texto a la izquierda */
+    margin: 20px auto;     /* Centra el cuadro en la página */
+    padding-left: 20px;    /* Deja espacio para los puntitos */
+}
+
+li {
+    margin-bottom: 10px;   /* Separa un servicio del otro */
+    font-size: 1.1rem;     /* Hace la letra un poquito más grande */
+}
+
+.contacto {
+    text-align: center;
+    padding: 40px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+}
+
+.texto-mision {
+    font-style: italic;
+    font-size: 1.2rem;
+    max-width: 800px;
+    margin: 0 auto 40px auto;
+    line-height: 1.6;
+    color: #555;
+}
+
+.datos-contacto h3 {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.info-group {
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+.etiqueta {
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #000;
+}
+
+.info-group a {
+    color: #007bff; /* Color azul de enlace profesional */
+    text-decoration: none;
+    transition: color 0.3s;
+    margin-bottom: 5px;
+}
+
+.info-group a:hover {
+    color: #0056b3;
+    text-decoration: underline;
+}
